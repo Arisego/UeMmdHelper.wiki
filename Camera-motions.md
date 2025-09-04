@@ -20,4 +20,10 @@ A new camera track will be created in level sequence.
 
 <img width="368" height="221" alt="Sample Camera Config" src="https://github.com/user-attachments/assets/41106614-b61b-419d-86bf-4b41cfbff83e" />
 
+## Quick test
+
+You may find the camera blur as it may not focusing your character, You can use the tracking settings in focus to get a quick result.
+
+<img width="372" height="221" alt="Tracking" src="https://github.com/user-attachments/assets/8b4cb3dc-b2e6-4884-87ce-478f4d064861" />
+
 
