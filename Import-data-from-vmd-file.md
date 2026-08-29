@@ -4,6 +4,8 @@ We use a custom data asset to store the motion data from `VMD` file.
 
 Create a new data asset in `Miscellaneous`/`Data Asset`, search and select `Motion Data Asset`
 
+> Now on UE5.8 `Data Asset` is located in `Data` category, you can always search it by name to find it if it's not in the described place.
+
 <img width="464" height="302" alt="74hNlPuQOi" src="https://github.com/user-attachments/assets/c61fe76b-dffb-4a91-91d9-1df93211e050" />
 
 ## Import data
