@@ -17,7 +17,7 @@ You can find the variable in `Graph Explorer`
 
 ![morph-config](images/morph-config.png)
 
-Now you can copy and paste the config value from `VmdControlRigMorphConfig` we generated in [last step](/control-rig-sequencer/Prepare-Data.md).
+Now you can copy and paste the config value from `VmdControlRigMorphConfig` we generated in [last step](Prepare-Data.md).
 
 ## Forward Solve
 
@@ -31,4 +31,4 @@ In a empty new control rig, the final config may look like this:
 
 ## Next Step
 
-Now we can use this control rig to generate morph anim in level sequencer in [next step](/control-rig-sequencer/Generate-Sequencer-Curve.md)
+Now we can use this control rig to generate morph anim in level sequencer in [next step](Generate-Sequencer-Curve.md)

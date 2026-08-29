@@ -26,4 +26,4 @@ When config is done, click the `GenerateControlRigConfig` button in `ControlRig`
 
 ## Next Step
 
-In [next step](/control-rig-sequencer/Setup-Control-Rig.md), we will setup morph controls in Control Rig.
+In [next step](Setup-Control-Rig.md), we will setup morph controls in Control Rig.

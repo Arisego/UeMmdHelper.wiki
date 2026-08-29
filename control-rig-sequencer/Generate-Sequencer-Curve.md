@@ -1,6 +1,6 @@
 If you are not familiar with `Level Sequencer`, please refer to official document. It will be a lot of work to explain how to make control rig work in level sequencer, so we will ignore it here.
 
-> Make sure the control rig configured in [last step](/control-rig-sequencer/Setup-Control-Rig.md) works in level sequencer, you can control the morph with the control rig track if every thing is ok.
+> Make sure the control rig configured in [last step](Setup-Control-Rig.md) works in level sequencer, you can control the morph with the control rig track if every thing is ok.
 
 To push mroph anime data into level control rig track, do the folloing step. You can find detail info in `Output log` to find why operation failed.
 
