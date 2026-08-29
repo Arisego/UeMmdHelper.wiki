@@ -6,7 +6,7 @@ You must have two data in your `Motion Data Asset`:
 
 See [Import data from vmd file](Import-data-from-vmd-file.md) to import `VMD` data into data asset. The target file should contains morph anime. You can check the `Morph Tracks` property to see if they exist.
 
-![motion data morph tracks](/images/motion-data-morph-tracks.png)
+![motion data morph tracks](images/motion-data-morph-tracks.png)
 
 ## Config morph mapping
 
@@ -16,7 +16,7 @@ If the raw morph name is the same with the target mesh, added them to `DirectCop
 
 If the morph name need mapping, the `MorphMapConfigs` will be reused. You can config it there.
 
-![GenerateControlRigConfig](/images/GenerateControlRigConfig.png)
+![GenerateControlRigConfig](images/GenerateControlRigConfig.png)
 
 When config is done, click the `GenerateControlRigConfig` button in `ControlRig` category. Then the `VmdControlRigMorphConfig` and `ControlNameToRawName` will be generated.
 

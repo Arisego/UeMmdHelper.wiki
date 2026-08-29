@@ -5,17 +5,17 @@ In this step we will setup morph mapping on `Control Rig` asset, this article as
 
 Add `initmorphcontrol`  fucnticon call to `Construction Event`. You can find it by drag and search:
 
-![initmorphcontrol](/images/InitMorphControl.png)
+![initmorphcontrol](images/InitMorphControl.png)
 
 If you do not have `Construction Event`, just right click and search it.
 
 After function ready, drag the `Morph Config` and promote it to variable.
 
-![promoteToVariable](/images/promoteToVariable.png)
+![promoteToVariable](images/promoteToVariable.png)
 
 You can find the variable in `Graph Explorer`
 
-![morph-config](/images/morph-config.png)
+![morph-config](images/morph-config.png)
 
 Now you can copy and paste the config value from `VmdControlRigMorphConfig` we generated in [last step](/control-rig-sequencer/Prepare-Data.md).
 
@@ -27,7 +27,7 @@ Use the `Morph Config` varaible for parameter, so we can ensure they are the sam
 
 In a empty new control rig, the final config may look like this:
 
-![Morph control rig](/images/Morph-control-rig.png)
+![Morph control rig](images/Morph-control-rig.png)
 
 ## Next Step
 

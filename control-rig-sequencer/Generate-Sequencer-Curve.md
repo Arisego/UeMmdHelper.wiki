@@ -10,6 +10,6 @@ To push mroph anime data into level control rig track, do the folloing step. You
 
 You will see the morph curver keys in level sequencer if every thing goes right. If not, you can check the output log for detail info.
 
-![morph curve in sequencer](/images/ControlRigSeqeuncerMorph.png)
+![morph curve in sequencer](images/ControlRigSeqeuncerMorph.png)
 
 This is a sample image of how level sequencer will look after cuver creation.
