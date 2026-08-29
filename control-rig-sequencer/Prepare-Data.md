@@ -4,7 +4,7 @@ You must have two data in your `Motion Data Asset`:
 
 ## Morph animation
 
-See [Import data from vmd file](Import-data-from-vmd-file.md) to import `VMD` data into data asset. The target file should contains morph anime. You can check the `Morph Tracks` property to see if they exist.
+See [Import data from vmd file](Import-data-from-vmd-file) to import `VMD` data into data asset. The target file should contains morph anime. You can check the `Morph Tracks` property to see if they exist.
 
 ![motion data morph tracks](images/motion-data-morph-tracks.png)
 
@@ -26,4 +26,4 @@ When config is done, click the `GenerateControlRigConfig` button in `ControlRig`
 
 ## Next Step
 
-In [next step](Setup-Control-Rig.md), we will setup morph controls in Control Rig.
+In [next step](Setup-Control-Rig), we will setup morph controls in Control Rig.
